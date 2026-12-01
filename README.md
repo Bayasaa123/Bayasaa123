@@ -77,4 +77,3 @@ Raw .DAT files ─▶ Bronze ─▶ Silver (validated, Delta MERGE) ─▶ dbt m
 
 ---
 
-<p align="center"><i>Turning raw data into trusted, meaningful insights.</i></p>
